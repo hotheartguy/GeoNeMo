@@ -67,6 +67,8 @@ ignore_patterns:
   # Third-party code keeps its own license and notices.
   - "*/vendor/allenai_s2/*"
   - "*/vendor/maplibre/*"
+  # The community Taiwan pack carries its author's own SPDX copyright header.
+  - "packs/taiwan/*"
   # Written by Next.js, which rewrites it on every build.
   - "*/next-env.d.ts"
 

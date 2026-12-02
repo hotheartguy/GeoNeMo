@@ -97,6 +97,7 @@ members = [
     "packs/maritime",
     "packs/clay",
     "packs/nemotron",
+    "packs/taiwan",
     "reference/application/monitoring",
     "reference/orchestration/agent-service",
 ]
@@ -129,6 +130,7 @@ testpaths = [
     "packs/maritime/tests",
     "packs/clay/tests",
     "packs/nemotron/tests",
+    "packs/taiwan/tests",
     "reference/application/monitoring/tests",
     "reference/orchestration/agent-service/tests",
     "reference/orchestration/maritime/tests",
@@ -146,6 +148,7 @@ pythonpath = [
     "packs/maritime/tests",
     "packs/clay/tests",
     "packs/nemotron/tests",
+    "packs/taiwan/tests",
     "reference/application/monitoring/tests",
     "reference/orchestration/agent-service/tests",
     "deploy/tests",

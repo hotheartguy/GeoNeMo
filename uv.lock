@@ -20,6 +20,7 @@ members = [
     "geonemo-pack-maritime",
     "geonemo-pack-nemotron",
     "geonemo-pack-sentinel",
+    "geonemo-pack-taiwan",
     "geonemo-server",
 ]
 
@@ -953,6 +954,17 @@ requires-dist = [
     { name = "shapely", specifier = ">=2.0" },
     { name = "typer", specifier = ">=0.12" },
 ]
+
+[[package]]
+name = "geonemo-pack-taiwan"
+version = "0.1.0"
+source = { editable = "packs/taiwan" }
+dependencies = [
+    { name = "geonemo-server" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "geonemo-server", editable = "." }]
 
 [[package]]
 name = "geonemo-server"

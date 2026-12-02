@@ -13,6 +13,7 @@ PARTS = (
     "packs/maritime",
     "packs/clay",
     "packs/nemotron",
+    "packs/taiwan",
     "reference/application/monitoring",
     "reference/orchestration/agent-service",
 )
