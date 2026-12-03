@@ -30,7 +30,7 @@ Each published package and each skill carries a copy of the root `LICENSE` and
 | `core/mcp` | `geonemo-mcp` |
 | `models/LE` | LittleEngine Core, the model components package |
 | `packs/clay`, `packs/maritime`, `packs/nemotron`, `packs/sentinel` | The packs' packages |
-| `packs/taiwan` | The community Taiwan pack's package; its files carry Chi-Jen Chen's SPDX copyright header |
+| `packs/insar`, `packs/taiwan` | The community InSAR and Taiwan packs' packages; their files carry Chi-Jen Chen's SPDX copyright header |
 | `packs/sentinel/pipelines/ingest` | `cugeo-pipeline`, the batch ingestion pipeline |
 | `reference/application/monitoring` | `geonemo-monitoring` |
 | `reference/application/console` | The Console and its image |

@@ -45,6 +45,10 @@ dir = "packs/nemotron"
 package = "geonemo/packs/nemotron"
 
 [[scan]]
+dir = "packs/insar"
+package = "geonemo/packs/insar"
+
+[[scan]]
 dir = "packs/taiwan"
 package = "geonemo/packs/taiwan"
 
@@ -165,6 +169,10 @@ tier = "pack:clay"
 [[rule]]
 path = "packs/nemotron/"
 tier = "pack:nemotron"
+
+[[rule]]
+path = "packs/insar/"
+tier = "pack:insar"
 
 [[rule]]
 path = "packs/taiwan/"

@@ -34,7 +34,7 @@ case "${1:-}" in
     python ci/docs_snapshots.py --check
     export SOURCE_DATE_EPOCH=1791590400
     python -m build --no-isolation --wheel --outdir dist/client contracts/client
-    for project in . packs/sentinel packs/maritime packs/clay packs/nemotron packs/taiwan \
+    for project in . packs/sentinel packs/maritime packs/clay packs/nemotron packs/insar packs/taiwan \
       reference/application/monitoring reference/orchestration/agent-service; do
       python -m build --no-isolation --wheel --outdir dist/service "$project"
     done

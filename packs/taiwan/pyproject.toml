@@ -4,13 +4,14 @@
 [project]
 name = "geonemo-pack-taiwan"
 version = "0.1.0"
-description = "A community pack for the GeoNeMo Toolkit: Taiwan slope-hazard layers, InSAR deformation and slope-deformation findings."
+description = "A community pack for the GeoNeMo Toolkit: Taiwan slope-hazard layers, rainfall and slope readings on top of the InSAR pack."
 requires-python = ">=3.12,<3.14"
 license = "Apache-2.0"
 license-files = ["LICENSE", "NOTICE"]
 authors = [{ name = "Chi-Jen Chen" }]
 dependencies = [
     "geonemo-server>=0.2.0,<0.3",
+    "geonemo-pack-insar>=0.1.0,<0.2",
 ]
 
 [build-system]
@@ -26,3 +27,4 @@ packages = [
 
 [tool.uv.sources]
 geonemo-server = { workspace = true }
+geonemo-pack-insar = { workspace = true }

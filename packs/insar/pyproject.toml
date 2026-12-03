@@ -1,0 +1,28 @@
+# SPDX-FileCopyrightText: Copyright (c) 2026 Chi-Jen Chen
+# SPDX-License-Identifier: Apache-2.0
+
+[project]
+name = "geonemo-pack-insar"
+version = "0.1.0"
+description = "A community pack for the GeoNeMo Toolkit: Sentinel-1 and NISAR ground-deformation results and ground-deformation findings."
+requires-python = ">=3.12,<3.14"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "Chi-Jen Chen" }]
+dependencies = [
+    "geonemo-server>=0.2.0,<0.3",
+]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+# Each folder is its import package; ci/server_packages.py derives this list.
+package-dir = { "geonemo.packs.insar" = "." }
+packages = [
+    "geonemo.packs.insar",
+]
+
+[tool.uv.sources]
+geonemo-server = { workspace = true }

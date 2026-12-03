@@ -17,6 +17,7 @@ members = [
     "geonemo-mcp",
     "geonemo-monitoring",
     "geonemo-pack-clay",
+    "geonemo-pack-insar",
     "geonemo-pack-maritime",
     "geonemo-pack-nemotron",
     "geonemo-pack-sentinel",
@@ -853,6 +854,17 @@ requires-dist = [
 ]
 
 [[package]]
+name = "geonemo-pack-insar"
+version = "0.1.0"
+source = { editable = "packs/insar" }
+dependencies = [
+    { name = "geonemo-server" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "geonemo-server", editable = "." }]
+
+[[package]]
 name = "geonemo-pack-maritime"
 version = "0.2.0"
 source = { editable = "packs/maritime" }
@@ -960,11 +972,15 @@ name = "geonemo-pack-taiwan"
 version = "0.1.0"
 source = { editable = "packs/taiwan" }
 dependencies = [
+    { name = "geonemo-pack-insar" },
     { name = "geonemo-server" },
 ]
 
 [package.metadata]
-requires-dist = [{ name = "geonemo-server", editable = "." }]
+requires-dist = [
+    { name = "geonemo-pack-insar", editable = "packs/insar" },
+    { name = "geonemo-server", editable = "." },
+]
 
 [[package]]
 name = "geonemo-server"
